@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="8" x2="148" y2="158" gradientUnits="userSpaceOnUse"><stop stop-color="#35402b"/><stop offset="1" stop-color="#171b17"/></linearGradient>
+    <linearGradient id="shirt" x1="51" y1="104" x2="108" y2="160" gradientUnits="userSpaceOnUse"><stop stop-color="#c5f36b"/><stop offset="1" stop-color="#6b873b"/></linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="80" fill="url(#bg)"/>
+  <circle cx="80" cy="80" r="73" stroke="#c5f36b" stroke-opacity=".32" stroke-width="2"/>
+  <path d="M43 151c4-25 17-39 37-39s33 14 37 39" fill="url(#shirt)"/>
+  <path d="M59 64c0-18 9-29 22-29 15 0 23 11 23 29v12c0 16-10 27-23 27S59 92 59 76V64Z" fill="#e3b69a"/>
+  <path d="M56 69c-4-24 8-42 28-42 20 0 29 15 26 39l-8-11-2-9c-12 10-25 13-43 12l-1 11Z" fill="#20211e"/>
+  <path d="M71 73h2m17 0h2" stroke="#41332d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M75 88c4 3 8 3 12 0" stroke="#9d6656" stroke-width="2" stroke-linecap="round"/>
+</svg>
